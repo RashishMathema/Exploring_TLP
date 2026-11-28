@@ -1,0 +1,9 @@
+RUN op6_issue1_p1
+PASS op6_issue1_p1 roi_ms=0.007551 checksum=681.937500
+RUN op6_issue1_p2
+PASS op6_issue1_p2 roi_ms=0.004047 checksum=681.937500
+RUN op6_issue1_p4
+PASS op6_issue1_p4 roi_ms=0.002269 checksum=681.937500
+RUN op6_issue1_p8
+PASS op6_issue1_p8 roi_ms=0.001421 checksum=681.937500
+COMPLETE 4 DAXPY cases; summary=/home/rashish_mathema/gem5/assignment6_tlp/results/smoke/summary.csv

@@ -1,0 +1,2 @@
+PASS 64 native pthread cases, including nondivisible and empty partitions.
+This validates workload arithmetic and basic threading, not gem5 execution.

@@ -1,0 +1,535 @@
+{
+  "status": "PASS",
+  "kind": "host-native correctness only; not gem5",
+  "cases": 64,
+  "compiler_command": [
+    "gcc",
+    "-O3",
+    "-pthread",
+    "-fno-tree-vectorize",
+    "-fno-tree-slp-vectorize",
+    "-ffp-contract=off",
+    "-fno-unroll-loops",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "/workspace/scratch/5eab606c78df/output/assignment6/project/workloads/daxpy.c",
+    "-lm",
+    "-o",
+    "/workspace/scratch/5eab606c78df/output/assignment6/project/bin/daxpy_native"
+  ],
+  "records": [
+    {
+      "threads": 1,
+      "n": 1,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=1 n=1 repeats=2 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 1,
+      "n": 1,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=1 n=1 repeats=2 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 1,
+      "n": 1,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=1 n=1 repeats=16 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 1,
+      "n": 1,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=1 n=1 repeats=16 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 1,
+      "n": 257,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 681.9375,
+      "console": "DAXPY_RESULT threads=1 n=257 repeats=2 control=0 checksum=681.937500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=257 warm_checksum=404.750000"
+    },
+    {
+      "threads": 1,
+      "n": 257,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=1 n=257 repeats=2 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=257 warm_checksum=404.750000"
+    },
+    {
+      "threads": 1,
+      "n": 257,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 4562.5625,
+      "console": "DAXPY_RESULT threads=1 n=257 repeats=16 control=0 checksum=4562.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=257 warm_checksum=404.750000"
+    },
+    {
+      "threads": 1,
+      "n": 257,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=1 n=257 repeats=16 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=257 warm_checksum=404.750000"
+    },
+    {
+      "threads": 1,
+      "n": 8192,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 21998.65625,
+      "console": "DAXPY_RESULT threads=1 n=8192 repeats=2 control=0 checksum=21998.656250000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8192 warm_checksum=13046.859375"
+    },
+    {
+      "threads": 1,
+      "n": 8192,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=1 n=8192 repeats=2 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8192 warm_checksum=13046.859375"
+    },
+    {
+      "threads": 1,
+      "n": 8192,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147323.8125,
+      "console": "DAXPY_RESULT threads=1 n=8192 repeats=16 control=0 checksum=147323.812500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8192 warm_checksum=13046.859375"
+    },
+    {
+      "threads": 1,
+      "n": 8192,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=1 n=8192 repeats=16 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8192 warm_checksum=13046.859375"
+    },
+    {
+      "threads": 1,
+      "n": 8195,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 22007.625,
+      "console": "DAXPY_RESULT threads=1 n=8195 repeats=2 control=0 checksum=22007.625000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8195 warm_checksum=13052.312500"
+    },
+    {
+      "threads": 1,
+      "n": 8195,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=1 n=8195 repeats=2 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8195 warm_checksum=13052.312500"
+    },
+    {
+      "threads": 1,
+      "n": 8195,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147382.0,
+      "console": "DAXPY_RESULT threads=1 n=8195 repeats=16 control=0 checksum=147382.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8195 warm_checksum=13052.312500"
+    },
+    {
+      "threads": 1,
+      "n": 8195,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=1 n=8195 repeats=16 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=8195 warm_checksum=13052.312500"
+    },
+    {
+      "threads": 2,
+      "n": 1,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=2 n=1 repeats=2 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 2,
+      "n": 1,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=2 n=1 repeats=2 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 2,
+      "n": 1,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=2 n=1 repeats=16 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 2,
+      "n": 1,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=2 n=1 repeats=16 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 2,
+      "n": 257,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 681.9375,
+      "console": "DAXPY_RESULT threads=2 n=257 repeats=2 control=0 checksum=681.937500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=128 warm_checksum=193.781250\nWORKER id=1 begin=128 end=257 warm_checksum=210.968750"
+    },
+    {
+      "threads": 2,
+      "n": 257,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=2 n=257 repeats=2 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=128 warm_checksum=193.781250\nWORKER id=1 begin=128 end=257 warm_checksum=210.968750"
+    },
+    {
+      "threads": 2,
+      "n": 257,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 4562.5625,
+      "console": "DAXPY_RESULT threads=2 n=257 repeats=16 control=0 checksum=4562.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=128 warm_checksum=193.781250\nWORKER id=1 begin=128 end=257 warm_checksum=210.968750"
+    },
+    {
+      "threads": 2,
+      "n": 257,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=2 n=257 repeats=16 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=128 warm_checksum=193.781250\nWORKER id=1 begin=128 end=257 warm_checksum=210.968750"
+    },
+    {
+      "threads": 2,
+      "n": 8192,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 21998.65625,
+      "console": "DAXPY_RESULT threads=2 n=8192 repeats=2 control=0 checksum=21998.656250000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4096 warm_checksum=6521.484375\nWORKER id=1 begin=4096 end=8192 warm_checksum=6525.375000"
+    },
+    {
+      "threads": 2,
+      "n": 8192,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=2 n=8192 repeats=2 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4096 warm_checksum=6521.484375\nWORKER id=1 begin=4096 end=8192 warm_checksum=6525.375000"
+    },
+    {
+      "threads": 2,
+      "n": 8192,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147323.8125,
+      "console": "DAXPY_RESULT threads=2 n=8192 repeats=16 control=0 checksum=147323.812500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4096 warm_checksum=6521.484375\nWORKER id=1 begin=4096 end=8192 warm_checksum=6525.375000"
+    },
+    {
+      "threads": 2,
+      "n": 8192,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=2 n=8192 repeats=16 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4096 warm_checksum=6521.484375\nWORKER id=1 begin=4096 end=8192 warm_checksum=6525.375000"
+    },
+    {
+      "threads": 2,
+      "n": 8195,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 22007.625,
+      "console": "DAXPY_RESULT threads=2 n=8195 repeats=2 control=0 checksum=22007.625000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4097 warm_checksum=6523.031250\nWORKER id=1 begin=4097 end=8195 warm_checksum=6529.281250"
+    },
+    {
+      "threads": 2,
+      "n": 8195,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=2 n=8195 repeats=2 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4097 warm_checksum=6523.031250\nWORKER id=1 begin=4097 end=8195 warm_checksum=6529.281250"
+    },
+    {
+      "threads": 2,
+      "n": 8195,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147382.0,
+      "console": "DAXPY_RESULT threads=2 n=8195 repeats=16 control=0 checksum=147382.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4097 warm_checksum=6523.031250\nWORKER id=1 begin=4097 end=8195 warm_checksum=6529.281250"
+    },
+    {
+      "threads": 2,
+      "n": 8195,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=2 n=8195 repeats=16 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=4097 warm_checksum=6523.031250\nWORKER id=1 begin=4097 end=8195 warm_checksum=6529.281250"
+    },
+    {
+      "threads": 4,
+      "n": 1,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=4 n=1 repeats=2 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 4,
+      "n": 1,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=4 n=1 repeats=2 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 4,
+      "n": 1,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=4 n=1 repeats=16 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 4,
+      "n": 1,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=4 n=1 repeats=16 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 4,
+      "n": 257,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 681.9375,
+      "console": "DAXPY_RESULT threads=4 n=257 repeats=2 control=0 checksum=681.937500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=64 warm_checksum=94.984375\nWORKER id=1 begin=64 end=128 warm_checksum=98.796875\nWORKER id=2 begin=128 end=192 warm_checksum=102.609375\nWORKER id=3 begin=192 end=257 warm_checksum=108.359375"
+    },
+    {
+      "threads": 4,
+      "n": 257,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=4 n=257 repeats=2 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=64 warm_checksum=94.984375\nWORKER id=1 begin=64 end=128 warm_checksum=98.796875\nWORKER id=2 begin=128 end=192 warm_checksum=102.609375\nWORKER id=3 begin=192 end=257 warm_checksum=108.359375"
+    },
+    {
+      "threads": 4,
+      "n": 257,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 4562.5625,
+      "console": "DAXPY_RESULT threads=4 n=257 repeats=16 control=0 checksum=4562.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=64 warm_checksum=94.984375\nWORKER id=1 begin=64 end=128 warm_checksum=98.796875\nWORKER id=2 begin=128 end=192 warm_checksum=102.609375\nWORKER id=3 begin=192 end=257 warm_checksum=108.359375"
+    },
+    {
+      "threads": 4,
+      "n": 257,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=4 n=257 repeats=16 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=64 warm_checksum=94.984375\nWORKER id=1 begin=64 end=128 warm_checksum=98.796875\nWORKER id=2 begin=128 end=192 warm_checksum=102.609375\nWORKER id=3 begin=192 end=257 warm_checksum=108.359375"
+    },
+    {
+      "threads": 4,
+      "n": 8192,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 21998.65625,
+      "console": "DAXPY_RESULT threads=4 n=8192 repeats=2 control=0 checksum=21998.656250000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4096 warm_checksum=3267.468750\nWORKER id=2 begin=4096 end=6144 warm_checksum=3264.421875\nWORKER id=3 begin=6144 end=8192 warm_checksum=3260.953125"
+    },
+    {
+      "threads": 4,
+      "n": 8192,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=4 n=8192 repeats=2 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4096 warm_checksum=3267.468750\nWORKER id=2 begin=4096 end=6144 warm_checksum=3264.421875\nWORKER id=3 begin=6144 end=8192 warm_checksum=3260.953125"
+    },
+    {
+      "threads": 4,
+      "n": 8192,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147323.8125,
+      "console": "DAXPY_RESULT threads=4 n=8192 repeats=16 control=0 checksum=147323.812500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4096 warm_checksum=3267.468750\nWORKER id=2 begin=4096 end=6144 warm_checksum=3264.421875\nWORKER id=3 begin=6144 end=8192 warm_checksum=3260.953125"
+    },
+    {
+      "threads": 4,
+      "n": 8192,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=4 n=8192 repeats=16 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4096 warm_checksum=3267.468750\nWORKER id=2 begin=4096 end=6144 warm_checksum=3264.421875\nWORKER id=3 begin=6144 end=8192 warm_checksum=3260.953125"
+    },
+    {
+      "threads": 4,
+      "n": 8195,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 22007.625,
+      "console": "DAXPY_RESULT threads=4 n=8195 repeats=2 control=0 checksum=22007.625000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4097 warm_checksum=3269.015625\nWORKER id=2 begin=4097 end=6146 warm_checksum=3267.796875\nWORKER id=3 begin=6146 end=8195 warm_checksum=3261.484375"
+    },
+    {
+      "threads": 4,
+      "n": 8195,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=4 n=8195 repeats=2 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4097 warm_checksum=3269.015625\nWORKER id=2 begin=4097 end=6146 warm_checksum=3267.796875\nWORKER id=3 begin=6146 end=8195 warm_checksum=3261.484375"
+    },
+    {
+      "threads": 4,
+      "n": 8195,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147382.0,
+      "console": "DAXPY_RESULT threads=4 n=8195 repeats=16 control=0 checksum=147382.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4097 warm_checksum=3269.015625\nWORKER id=2 begin=4097 end=6146 warm_checksum=3267.796875\nWORKER id=3 begin=6146 end=8195 warm_checksum=3261.484375"
+    },
+    {
+      "threads": 4,
+      "n": 8195,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=4 n=8195 repeats=16 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=2048 warm_checksum=3254.015625\nWORKER id=1 begin=2048 end=4097 warm_checksum=3269.015625\nWORKER id=2 begin=4097 end=6146 warm_checksum=3267.796875\nWORKER id=3 begin=6146 end=8195 warm_checksum=3261.484375"
+    },
+    {
+      "threads": 8,
+      "n": 1,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=8 n=1 repeats=2 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=0 warm_checksum=0.000000\nWORKER id=4 begin=0 end=0 warm_checksum=0.000000\nWORKER id=5 begin=0 end=0 warm_checksum=0.000000\nWORKER id=6 begin=0 end=0 warm_checksum=0.000000\nWORKER id=7 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 8,
+      "n": 1,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=8 n=1 repeats=2 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=0 warm_checksum=0.000000\nWORKER id=4 begin=0 end=0 warm_checksum=0.000000\nWORKER id=5 begin=0 end=0 warm_checksum=0.000000\nWORKER id=6 begin=0 end=0 warm_checksum=0.000000\nWORKER id=7 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 8,
+      "n": 1,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=8 n=1 repeats=16 control=0 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=0 warm_checksum=0.000000\nWORKER id=4 begin=0 end=0 warm_checksum=0.000000\nWORKER id=5 begin=0 end=0 warm_checksum=0.000000\nWORKER id=6 begin=0 end=0 warm_checksum=0.000000\nWORKER id=7 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 8,
+      "n": 1,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 0.0,
+      "console": "DAXPY_RESULT threads=8 n=1 repeats=16 control=1 checksum=0.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=0 warm_checksum=0.000000\nWORKER id=1 begin=0 end=0 warm_checksum=0.000000\nWORKER id=2 begin=0 end=0 warm_checksum=0.000000\nWORKER id=3 begin=0 end=0 warm_checksum=0.000000\nWORKER id=4 begin=0 end=0 warm_checksum=0.000000\nWORKER id=5 begin=0 end=0 warm_checksum=0.000000\nWORKER id=6 begin=0 end=0 warm_checksum=0.000000\nWORKER id=7 begin=0 end=1 warm_checksum=0.000000"
+    },
+    {
+      "threads": 8,
+      "n": 257,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 681.9375,
+      "console": "DAXPY_RESULT threads=8 n=257 repeats=2 control=0 checksum=681.937500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=32 warm_checksum=47.015625\nWORKER id=1 begin=32 end=64 warm_checksum=47.968750\nWORKER id=2 begin=64 end=96 warm_checksum=48.921875\nWORKER id=3 begin=96 end=128 warm_checksum=49.875000\nWORKER id=4 begin=128 end=160 warm_checksum=50.828125\nWORKER id=5 begin=160 end=192 warm_checksum=51.781250\nWORKER id=6 begin=192 end=224 warm_checksum=52.734375\nWORKER id=7 begin=224 end=257 warm_checksum=55.625000"
+    },
+    {
+      "threads": 8,
+      "n": 257,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=8 n=257 repeats=2 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=32 warm_checksum=47.015625\nWORKER id=1 begin=32 end=64 warm_checksum=47.968750\nWORKER id=2 begin=64 end=96 warm_checksum=48.921875\nWORKER id=3 begin=96 end=128 warm_checksum=49.875000\nWORKER id=4 begin=128 end=160 warm_checksum=50.828125\nWORKER id=5 begin=160 end=192 warm_checksum=51.781250\nWORKER id=6 begin=192 end=224 warm_checksum=52.734375\nWORKER id=7 begin=224 end=257 warm_checksum=55.625000"
+    },
+    {
+      "threads": 8,
+      "n": 257,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 4562.5625,
+      "console": "DAXPY_RESULT threads=8 n=257 repeats=16 control=0 checksum=4562.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=32 warm_checksum=47.015625\nWORKER id=1 begin=32 end=64 warm_checksum=47.968750\nWORKER id=2 begin=64 end=96 warm_checksum=48.921875\nWORKER id=3 begin=96 end=128 warm_checksum=49.875000\nWORKER id=4 begin=128 end=160 warm_checksum=50.828125\nWORKER id=5 begin=160 end=192 warm_checksum=51.781250\nWORKER id=6 begin=192 end=224 warm_checksum=52.734375\nWORKER id=7 begin=224 end=257 warm_checksum=55.625000"
+    },
+    {
+      "threads": 8,
+      "n": 257,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 127.5625,
+      "console": "DAXPY_RESULT threads=8 n=257 repeats=16 control=1 checksum=127.562500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=32 warm_checksum=47.015625\nWORKER id=1 begin=32 end=64 warm_checksum=47.968750\nWORKER id=2 begin=64 end=96 warm_checksum=48.921875\nWORKER id=3 begin=96 end=128 warm_checksum=49.875000\nWORKER id=4 begin=128 end=160 warm_checksum=50.828125\nWORKER id=5 begin=160 end=192 warm_checksum=51.781250\nWORKER id=6 begin=192 end=224 warm_checksum=52.734375\nWORKER id=7 begin=224 end=257 warm_checksum=55.625000"
+    },
+    {
+      "threads": 8,
+      "n": 8192,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 21998.65625,
+      "console": "DAXPY_RESULT threads=8 n=8192 repeats=2 control=0 checksum=21998.656250000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3072 warm_checksum=1638.000000\nWORKER id=3 begin=3072 end=4096 warm_checksum=1629.468750\nWORKER id=4 begin=4096 end=5120 warm_checksum=1629.078125\nWORKER id=5 begin=5120 end=6144 warm_checksum=1635.343750\nWORKER id=6 begin=6144 end=7168 warm_checksum=1631.343750\nWORKER id=7 begin=7168 end=8192 warm_checksum=1629.609375"
+    },
+    {
+      "threads": 8,
+      "n": 8192,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=8 n=8192 repeats=2 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3072 warm_checksum=1638.000000\nWORKER id=3 begin=3072 end=4096 warm_checksum=1629.468750\nWORKER id=4 begin=4096 end=5120 warm_checksum=1629.078125\nWORKER id=5 begin=5120 end=6144 warm_checksum=1635.343750\nWORKER id=6 begin=6144 end=7168 warm_checksum=1631.343750\nWORKER id=7 begin=7168 end=8192 warm_checksum=1629.609375"
+    },
+    {
+      "threads": 8,
+      "n": 8192,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147323.8125,
+      "console": "DAXPY_RESULT threads=8 n=8192 repeats=16 control=0 checksum=147323.812500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3072 warm_checksum=1638.000000\nWORKER id=3 begin=3072 end=4096 warm_checksum=1629.468750\nWORKER id=4 begin=4096 end=5120 warm_checksum=1629.078125\nWORKER id=5 begin=5120 end=6144 warm_checksum=1635.343750\nWORKER id=6 begin=6144 end=7168 warm_checksum=1631.343750\nWORKER id=7 begin=7168 end=8192 warm_checksum=1629.609375"
+    },
+    {
+      "threads": 8,
+      "n": 8192,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4095.0625,
+      "console": "DAXPY_RESULT threads=8 n=8192 repeats=16 control=1 checksum=4095.062500000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3072 warm_checksum=1638.000000\nWORKER id=3 begin=3072 end=4096 warm_checksum=1629.468750\nWORKER id=4 begin=4096 end=5120 warm_checksum=1629.078125\nWORKER id=5 begin=5120 end=6144 warm_checksum=1635.343750\nWORKER id=6 begin=6144 end=7168 warm_checksum=1631.343750\nWORKER id=7 begin=7168 end=8192 warm_checksum=1629.609375"
+    },
+    {
+      "threads": 8,
+      "n": 8195,
+      "repeats": 2,
+      "control": 0,
+      "expected_checksum": 22007.625,
+      "console": "DAXPY_RESULT threads=8 n=8195 repeats=2 control=0 checksum=22007.625000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3073 warm_checksum=1640.859375\nWORKER id=3 begin=3073 end=4097 warm_checksum=1628.156250\nWORKER id=4 begin=4097 end=5121 warm_checksum=1628.968750\nWORKER id=5 begin=5121 end=6146 warm_checksum=1638.828125\nWORKER id=6 begin=6146 end=7170 warm_checksum=1628.718750\nWORKER id=7 begin=7170 end=8195 warm_checksum=1632.765625"
+    },
+    {
+      "threads": 8,
+      "n": 8195,
+      "repeats": 2,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=8 n=8195 repeats=2 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3073 warm_checksum=1640.859375\nWORKER id=3 begin=3073 end=4097 warm_checksum=1628.156250\nWORKER id=4 begin=4097 end=5121 warm_checksum=1628.968750\nWORKER id=5 begin=5121 end=6146 warm_checksum=1638.828125\nWORKER id=6 begin=6146 end=7170 warm_checksum=1628.718750\nWORKER id=7 begin=7170 end=8195 warm_checksum=1632.765625"
+    },
+    {
+      "threads": 8,
+      "n": 8195,
+      "repeats": 16,
+      "control": 0,
+      "expected_checksum": 147382.0,
+      "console": "DAXPY_RESULT threads=8 n=8195 repeats=16 control=0 checksum=147382.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3073 warm_checksum=1640.859375\nWORKER id=3 begin=3073 end=4097 warm_checksum=1628.156250\nWORKER id=4 begin=4097 end=5121 warm_checksum=1628.968750\nWORKER id=5 begin=5121 end=6146 warm_checksum=1638.828125\nWORKER id=6 begin=6146 end=7170 warm_checksum=1628.718750\nWORKER id=7 begin=7170 end=8195 warm_checksum=1632.765625"
+    },
+    {
+      "threads": 8,
+      "n": 8195,
+      "repeats": 16,
+      "control": 1,
+      "expected_checksum": 4097.0,
+      "console": "DAXPY_RESULT threads=8 n=8195 repeats=16 control=1 checksum=4097.000000000000 max_error=0 PASS\nWORKER id=0 begin=0 end=1024 warm_checksum=1623.343750\nWORKER id=1 begin=1024 end=2048 warm_checksum=1630.671875\nWORKER id=2 begin=2048 end=3073 warm_checksum=1640.859375\nWORKER id=3 begin=3073 end=4097 warm_checksum=1628.156250\nWORKER id=4 begin=4097 end=5121 warm_checksum=1628.968750\nWORKER id=5 begin=5121 end=6146 warm_checksum=1638.828125\nWORKER id=6 begin=6146 end=7170 warm_checksum=1628.718750\nWORKER id=7 begin=7170 end=8195 warm_checksum=1632.765625"
+    }
+  ]
+}

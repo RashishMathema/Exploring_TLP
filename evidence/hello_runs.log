@@ -1,0 +1,2 @@
+RUN hello
+PASS Hello World in gem5; /home/rashish_mathema/gem5/assignment6_tlp/results/hello/hello/console.log

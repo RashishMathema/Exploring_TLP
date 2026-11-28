@@ -1,0 +1,8 @@
+RUN op6_issue1_p1
+Traceback (most recent call last):
+  File "/home/rashish_mathema/gem5/assignment6_tlp/tools/run_sweep.py", line 67, in <module>
+    metrics = collect_run(out)
+              ^^^^^^^^^^^^^^^^
+  File "/home/rashish_mathema/gem5/assignment6_tlp/tools/collect.py", line 67, in collect_run
+    raise ValueError('Missing core instruction counter; inspect stats.txt')
+ValueError: Missing core instruction counter; inspect stats.txt

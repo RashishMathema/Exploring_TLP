@@ -1,0 +1,111 @@
+class MinorFU(SimObject):
+    type = "MinorFU"
+    cxx_header = "cpu/minor/func_unit.hh"
+    cxx_class = "gem5::MinorFU"
+
+    opClasses = Param.MinorOpClassSet(
+        MinorOpClassSet(),
+        "type of operations allowed on this functional unit",
+    )
+    opLat = Param.Cycles(1, "latency in cycles")
+    issueLat = Param.Cycles(
+        1, "cycles until another instruction can be issued"
+    )
+    timings = VectorParam.MinorFUTiming([], "extra decoding rules")
+
+    cantForwardFromFUIndices = VectorParam.Unsigned(
+        [],
+        "list of FU indices from which this FU can't receive and early"
+        " (forwarded) result",
+    )
+
+
+
+class MinorDefaultFloatSimdFU(MinorFU):
+    opClasses = minorMakeOpClassSet(
+        [
+            "FloatAdd",
+            "FloatCmp",
+            "FloatCvt",
+            "FloatMisc",
+            "FloatMult",
+            "FloatMultAcc",
+            "FloatDiv",
+            "FloatSqrt",
+            "Bf16Cvt",
+            "SimdAdd",
+            "SimdAddAcc",
+            "SimdAlu",
+            "SimdCmp",
+            "SimdCvt",
+            "SimdMisc",
+            "SimdMult",
+            "SimdMultAcc",
+            "SimdMatMultAcc",
+            "SimdShift",
+            "SimdShiftAcc",
+            "SimdDiv",
+            "SimdSqrt",
+            "SimdFloatAdd",
+            "SimdFloatAlu",
+            "SimdFloatCmp",
+            "SimdFloatCvt",
+            "SimdFloatDiv",
+            "SimdFloatMisc",
+            "SimdFloatMult",
+            "SimdFloatMultAcc",
+            "SimdFloatMatMultAcc",
+            "SimdFloatSqrt",
+            "SimdReduceAdd",
+            "SimdReduceAlu",
+            "SimdReduceCmp",
+            "SimdFloatReduceAdd",
+            "SimdFloatReduceCmp",
+            "SimdAes",
+            "SimdAesMix",
+            "SimdSha1Hash",
+            "SimdSha1Hash2",
+            "SimdSha256Hash",
+            "SimdSha256Hash2",
+            "SimdShaSigma2",
+            "SimdShaSigma3",
+            "SimdSha512Hash",
+            "SimdSha3",
+            "SimdSm3",
+            "SimdSm4e",
+            "SimdCrc",
+            "Matrix",
+            "MatrixMov",
+            "MatrixOP",
+            "SimdExt",
+            "SimdFloatExt",
+            "SimdFloatCvt",
+            "SimdConfig",
+            "SimdDotProd",
+            "SimdBf16Add",
+            "SimdBf16Cmp",
+            "SimdBf16Cvt",
+            "SimdBf16DotProd",
+            "SimdBf16MatMultAcc",
+            "SimdBf16Mult",
+            "SimdBf16MultAcc",
+        ]
+    )
+
+    timings = [MinorFUTiming(description="FloatSimd", srcRegsRelativeLats=[2])]
+    opLat = 6
+
+
+
+class MinorDefaultFUPool(MinorFUPool):
+    funcUnits = [
+        MinorDefaultIntFU(),
+        MinorDefaultIntFU(),
+        MinorDefaultIntMulFU(),
+        MinorDefaultIntDivFU(),
+        MinorDefaultFloatSimdFU(),
+        MinorDefaultPredFU(),
+        MinorDefaultMemFU(),
+        MinorDefaultMiscFU(),
+    ]
+

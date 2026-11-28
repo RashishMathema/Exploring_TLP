@@ -1,0 +1,72 @@
+aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+bin/daxpy_arm: ELF 64-bit LSB executable, ARM aarch64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=008fed298ad8cc4057dfcfb9e5100dd220878fc9, for GNU/Linux 3.7.0, not stripped
+bin/hello_arm: ELF 64-bit LSB executable, ARM aarch64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=7cd7eae6594a15b27df6f9ac93794b84206d5241, for GNU/Linux 3.7.0, not stripped
+fed0e07e930fecf1e73dce94dd44e69a5bf70c46
+Build information:
+
+gem5 version 26.0.0.0
+compiled Nov 15 2026 21:53:58
+build options:
+    ARMLMD_LICENSE_COUNT = 0
+    ARMLMD_LICENSE_FILE = 
+    BATCH = False
+    BATCH_CMD = 
+    BUILD_GPU = False
+    BUILD_ISA = True
+    HAVE_CAPSTONE = False
+    HAVE_DEPRECATED_NAMESPACE = True
+    HAVE_FENV = True
+    HAVE_HDF5 = False
+    HAVE_KVM = True
+    HAVE_PERF_ATTR_EXCLUDE_HOST = 1
+    HAVE_PNG = False
+    HAVE_POSIX_CLOCK = True
+    HAVE_PROTOBUF = True
+    HAVE_SYSTEMC = True
+    HAVE_TUNTAP = True
+    HAVE_VALGRIND = False
+    HAVE_ZSTD = True
+    KVM_ISA = x86
+    M5_BUILD_CACHE = 
+    MAXCORE_HOME = 
+    NUMBER_BITS_PER_SET = 128
+    PROTOCOL = CHI
+    PVLIB_FLAVOR = 
+    PVLIB_HOME = 
+    RUBY = True
+    RUBY_PROTOCOL_CHI = True
+    RUBY_PROTOCOL_GPU_VIPER = False
+    RUBY_PROTOCOL_Garnet_standalone = False
+    RUBY_PROTOCOL_MESI_Three_Level = False
+    RUBY_PROTOCOL_MESI_Three_Level_HTM = False
+    RUBY_PROTOCOL_MESI_Two_Level = False
+    RUBY_PROTOCOL_MI_example = False
+    RUBY_PROTOCOL_MOESI_AMD_Base = False
+    RUBY_PROTOCOL_MOESI_CMP_directory = False
+    RUBY_PROTOCOL_MOESI_CMP_token = False
+    RUBY_PROTOCOL_MOESI_hammer = False
+    RUBY_PROTOCOL_MSI = False
+    SIMGEN = 
+    SLICC_HTML = False
+    TARGET_GPU_ISA = 
+    TLM_PATH = 
+    USE_ARM_FASTMODEL = False
+    USE_ARM_ISA = True
+    USE_CAPSTONE = False
+    USE_EFENCE = False
+    USE_KVM = True
+    USE_MIPS_ISA = False
+    USE_MULTIPLE_PROTOCOLS = True
+    USE_POSIX_CLOCK = False
+    USE_POWER_ISA = False
+    USE_RISCV_ISA = False
+    USE_SPARC_ISA = False
+    USE_SYSTEMC = True
+    USE_TEST_OBJECTS = False
+    USE_X86_ISA = False
+    VEGA_GPU_ISA = False
+

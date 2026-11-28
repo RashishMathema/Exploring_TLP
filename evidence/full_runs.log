@@ -1,0 +1,57 @@
+RUN op1_issue6_p1
+PASS op1_issue6_p1 roi_ms=1.786735 checksum=147323.812500
+RUN op1_issue6_p2
+PASS op1_issue6_p2 roi_ms=0.893398 checksum=147323.812500
+RUN op1_issue6_p4
+PASS op1_issue6_p4 roi_ms=0.447077 checksum=147323.812500
+RUN op1_issue6_p8
+PASS op1_issue6_p8 roi_ms=0.197920 checksum=147323.812500
+RUN op2_issue5_p1
+PASS op2_issue5_p1 roi_ms=1.688434 checksum=147323.812500
+RUN op2_issue5_p2
+PASS op2_issue5_p2 roi_ms=0.844206 checksum=147323.812500
+RUN op2_issue5_p4
+PASS op2_issue5_p4 roi_ms=0.422422 checksum=147323.812500
+RUN op2_issue5_p8
+PASS op2_issue5_p8 roi_ms=0.181649 checksum=147323.812500
+RUN op3_issue4_p1
+PASS op3_issue4_p1 roi_ms=1.705047 checksum=147323.812500
+RUN op3_issue4_p2
+PASS op3_issue4_p2 roi_ms=0.852393 checksum=147323.812500
+RUN op3_issue4_p4
+PASS op3_issue4_p4 roi_ms=0.426535 checksum=147323.812500
+RUN op3_issue4_p8
+PASS op3_issue4_p8 roi_ms=0.181703 checksum=147323.812500
+RUN op4_issue3_p1
+PASS op4_issue3_p1 roi_ms=1.672047 checksum=147323.812500
+RUN op4_issue3_p2
+PASS op4_issue3_p2 roi_ms=0.836057 checksum=147323.812500
+RUN op4_issue3_p4
+PASS op4_issue3_p4 roi_ms=0.418343 checksum=147323.812500
+RUN op4_issue3_p8
+PASS op4_issue3_p8 roi_ms=0.181684 checksum=147323.812500
+RUN op5_issue2_p1
+PASS op5_issue2_p1 roi_ms=1.786733 checksum=147323.812500
+RUN op5_issue2_p2
+PASS op5_issue2_p2 roi_ms=0.893337 checksum=147323.812500
+RUN op5_issue2_p4
+PASS op5_issue2_p4 roi_ms=0.447071 checksum=147323.812500
+RUN op5_issue2_p8
+PASS op5_issue2_p8 roi_ms=0.198034 checksum=147323.812500
+RUN op6_issue1_p1
+PASS op6_issue1_p1 roi_ms=2.032495 checksum=147323.812500
+RUN op6_issue1_p2
+PASS op6_issue1_p2 roi_ms=1.016197 checksum=147323.812500
+RUN op6_issue1_p4
+PASS op6_issue1_p4 roi_ms=0.508444 checksum=147323.812500
+RUN op6_issue1_p8
+PASS op6_issue1_p8 roi_ms=0.230712 checksum=147323.812500
+RUN op6_issue1_p1_empty
+PASS op6_issue1_p1_empty roi_ms=0.000315 checksum=4095.062500
+RUN op6_issue1_p2_empty
+PASS op6_issue1_p2_empty roi_ms=0.000261 checksum=4095.062500
+RUN op6_issue1_p4_empty
+PASS op6_issue1_p4_empty roi_ms=0.000293 checksum=4095.062500
+RUN op6_issue1_p8_empty
+PASS op6_issue1_p8_empty roi_ms=0.000356 checksum=4095.062500
+COMPLETE 24 DAXPY cases; summary=/home/rashish_mathema/gem5/assignment6_tlp/results/full/summary.csv

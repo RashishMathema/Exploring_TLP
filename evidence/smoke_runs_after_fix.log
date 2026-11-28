@@ -1,0 +1,81 @@
+REUSED PASS op6_issue1_p1 roi_ms=0.007739 checksum=681.937500
+RUN op6_issue1_p2
+ot belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+src/base/socket.cc:249: info: system.remote_gdb: Listening for connections on port 7000
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Nov 15 2026 21:53:58
+gem5 started Nov 28 2026 11:07:53
+gem5 executing on LAPTOP-HPHIDP8P, pid 1749
+command line: /home/rashish_mathema/gem5/build/ARM/gem5.opt --outdir=/home/rashish_mathema/gem5/assignment6_tlp/results/smoke/op6_issue1_p2 /home/rashish_mathema/gem5/assignment6_tlp/configs/tlp_minor.py --binary /home/rashish_mathema/gem5/assignment6_tlp/bin/daxpy_arm --threads 2 --op-lat 6 --issue-lat 1 --n 257 --repeats 2
+
+CONFIG cores=2 contexts_per_core=1 opLat=6 issueLat=1
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.hh:1123: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+      Returning '/home/rashish_mathema/gem5/assignment6_tlp/bin/daxpy_arm'
+src/arch/arm/insts/pseudo.cc:174: warn: 	instruction 'bti' unimplemented
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rt_sigaction(...)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/arch/arm/isa.cc:1421: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1421: warn: User mode does not have SPSR
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/arch/arm/insts/pseudo.cc:174: warn: 	instruction 'bti' unimplemented
+ROI_BEGIN tick=243936000
+src/cpu/minor/execute.cc:973: panic: We should never hit the case where we try to commit from a suspended thread as the streamSeqNum should not match
+Memory Usage: 728648 KBytes
+Panic at tick 248025000
+Program aborted at tick 248025000
+--- BEGIN LIBC BACKTRACE ---
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem515print_backtraceEv+0x30)[0x5cbf2ced4f90]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem512abortHandlerEi+0x4c)[0x5cbf2cf18bcc]
+/lib/x86_64-linux-gnu/libc.so.6(+0x45330)[0x7a53a2445330]
+/lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x11c)[0x7a53a249ebec]
+/lib/x86_64-linux-gnu/libc.so.6(gsignal+0x1e)[0x7a53a244527e]
+/lib/x86_64-linux-gnu/libc.so.6(abort+0xdf)[0x7a53a24288ff]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(+0x2395955)[0x5cbf2b662955]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem55minor7Execute10commitInstENS_14RefCountingPtrINS0_12MinorDynInstEEEbRNS0_10BranchDataERSt10shared_ptrINS_9FaultBaseEERbSB_+0x3a5)[0x5cbf2c596c95]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem55minor7Execute6commitEsbbRNS0_10BranchDataE+0x2ac2)[0x5cbf2c59a6a2]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem55minor7Execute8evaluateEv+0xb36)[0x5cbf2c59e896]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem55minor8Pipeline8evaluateEv+0x104)[0x5cbf2c5e4a64]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(+0x3cc68e7)[0x5cbf2cf938e7]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem510EventQueue10serviceOneEv+0x110)[0x5cbf2cefdf70]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem59doSimLoopEPNS_10EventQueueE+0x68)[0x5cbf2cf7bf18]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_ZN4gem58simulateEm+0x293)[0x5cbf2cf7c9b3]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(+0x3be7762)[0x5cbf2ceb4762]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(+0x22bb07d)[0x5cbf2b58807d]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x1df4b8)[0x7a53a33df4b8]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(_PyObject_Call+0x5c)[0x7a53a338485c]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(_PyEval_EvalFrameDefault+0x8ec)[0x7a53a3319dec]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(PyEval_EvalCode+0x20f)[0x7a53a34a091f]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x29c8b0)[0x7a53a349c8b0]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(+0x1dfadc)[0x7a53a33dfadc]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(PyObject_Vectorcall+0x5c)[0x7a53a3382b2c]
+/lib/x86_64-linux-gnu/libpython3.12.so.1.0(_PyEval_EvalFrameDefault+0x40ee)[0x7a53a331d5ee]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(+0x3bc17a8)[0x5cbf2ce8e7a8]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(main+0x218)[0x5cbf2cf25778]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca)[0x7a53a242a1ca]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b)[0x7a53a242a28b]
+/home/rashish_mathema/gem5/build/ARM/gem5.opt(_start+0x25)[0x5cbf2b5578c5]
+--- END LIBC BACKTRACE ---
+For more info on how to address this issue, please visit https://www.gem5.org/documentation/general_docs/common-errors/ 
+
+
+gem5 failed in op6_issue1_p2; inspect the complete console.log
